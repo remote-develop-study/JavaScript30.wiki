@@ -1,1 +1,7 @@
-Welcome to the JavaScript30 wiki!
+## 미참여자 현황
+
+## 미학습자 현황
+
+---
+
+- 매주 갱신
